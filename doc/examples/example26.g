@@ -47,7 +47,7 @@
 # milk gene TAGCTAGCTAGCT to the
 # cola gene CTGACTGACT.
 # <P/>
-# A second question is to show that mad cow disease related
+# A second question is to show that the mad cow disease related
 # retro virus CTGCTACTGACT can be avoided at all times.
 # Can this be guaranteed?
 # <P/>
