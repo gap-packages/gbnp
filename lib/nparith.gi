@@ -305,8 +305,8 @@ InstallGlobalFunction(LTermsNP, lst -> List(lst,LTermNP));
 ### </Returns>
 ### <Description>
 ### Given a polynomial in NP format, this function
-### collects terms with same monomial, removes trivial monomials,
-### and orders the monomials, with biggest one first.
+### collects terms with the same monomial, removes trivial monomials,
+### and orders the monomials, with the biggest one first.
 ### <P/>
 ### <#Include Label="example-CleanNP">
 ### </Description>

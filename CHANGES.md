@@ -23,7 +23,7 @@ This file describes changes in the GBNP package.
 
 ## 1.1.0 (2024-08-29)
 
-- Fix a bug the could cause an unexpected error in the Grobner command
+- Fix a bug that could cause an unexpected error in the Grobner command
 - Add LMonNP, LTermNP, LTermsNP; FactorOutGcdNP
 - Integrate NMO manual as chapter 5 into the GBNP manual
 - Various janitorial changes
